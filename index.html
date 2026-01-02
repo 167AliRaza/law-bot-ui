@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Consultant Agent ⚖️</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0e0e10;
+            color: #e5e7eb;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #3f3f46;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #52525b;
+        }
+
+        /* Markdown Styles */
+        .prose-custom ul {
+            list-style-type: disc;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .prose-custom ol {
+            list-style-type: decimal;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .prose-custom li {
+            margin-bottom: 0.25rem;
+        }
+
+        .prose-custom p {
+            margin-bottom: 0.75rem;
+        }
+
+        .prose-custom p:last-child {
+            margin-bottom: 0;
+        }
+
+        .prose-custom h1,
+        .prose-custom h2,
+        .prose-custom h3 {
+            font-weight: 700;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            color: #ffffff;
+        }
+
+        .prose-custom code {
+            font-family: monospace;
+            background-color: rgba(63, 63, 70, 0.4);
+            padding: 0.2rem 0.4rem;
+            border-radius: 0.25rem;
+            font-size: 0.9em;
+        }
+
+        .prose-custom pre {
+            background-color: rgba(24, 24, 27, 0.8);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            overflow-x: auto;
+            margin-bottom: 0.75rem;
+            border: 1px solid rgba(63, 63, 70, 0.5);
+        }
+
+        .prose-custom pre code {
+            background-color: transparent;
+            padding: 0;
+        }
+
+        .prose-custom a {
+            color: #60a5fa;
+            text-decoration: underline;
+        }
+
+        .prose-custom blockquote {
+            border-left: 4px solid #3f3f46;
+            padding-left: 1rem;
+            font-style: italic;
+            color: #a1a1aa;
+            margin: 1rem 0;
+        }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react-markdown": "https://esm.sh/react-markdown@^9.0.1",
+    "remark-gfm": "https://esm.sh/remark-gfm@^4.0.0"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
